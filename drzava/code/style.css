@@ -1,0 +1,223 @@
+﻿/* color palette */
+/*
+    zuto: #fefa99
+    lime: #fbeeb0
+    zeleno: #487f2e
+    text-zeleno: #52823b
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: #000;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  background: #fefa99; 
+  background-size: cover;
+  background-position: center;
+
+  position: relative;
+  padding-bottom: 40px;   /* mesto za footer */
+}
+
+/*** HEADER ***/
+.top-bar {
+  text-align: center;
+  padding-top: 20px;
+  color: #52823b;
+  text-shadow: 0 0 4px gray;
+}
+
+.site-title {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+/*** NAVBAR ***/
+.main-nav {
+  background: #c4fea9;
+  width: 100%;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: inline-flex;
+  overflow: hidden;
+}
+
+.main-nav li {
+  padding: 16px 70px;
+  float: left;
+}
+
+.main-nav a {
+  display: inline-block;
+  size: absolute;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 14px;
+    transition: 
+    color 0.5s ease-in-out,
+    transform 1s ease-in-out;
+}
+
+/*** SELECTED ***/
+.main-nav li.active {
+  background-color: #487f2e;
+}
+
+.main-nav li.active a {
+  color: #fefa99;
+}
+
+.main-nav a:hover {
+  color: #487f2e;
+  transform: scale(1.2);
+}
+
+/*** GEOGRAFIJA ***/
+.content-title {
+   text-align: center;
+   color: #52823b;
+   margin: 15px;
+}
+
+/***  ***/
+.container {
+  display: flex;
+  -webkit-place-items: center;
+  place-items: center;
+}
+
+.container-text {
+  font-size: 40px;
+  text-orientation: upright;
+  writing-mode: vertical-lr;
+  height: 550px;
+  vertical-align: middle;
+  letter-spacing: 8px;
+  padding: 40px;
+  float: right;
+  position: relative;
+  left: 25%;
+  color: #52823b;
+  text-shadow: #487f2e 2px 2px 10px;
+}
+
+.container-image {
+  position:absolute;
+  left: 35%;
+  bottom: 0%;
+  height: 78%;
+  width: 30%;
+  background-image: url("../media/slike/karta.jpg");
+  background-size: cover;
+  background-position: 38% -20%;
+}
+
+/*** ZASTAVE ***/
+.flag{
+  position:absolute;
+  height: 5%;
+  width: 5%;
+  border: solid;
+  cursor: pointer;
+  transition: transform 0.75s;
+}
+
+.flag:hover {
+  transform: scale(1.2);
+}
+
+#RS{
+left: 47%;
+bottom: 40%;
+}
+
+#RU{
+left: 55%;
+bottom: 65%;
+}
+
+#BG{
+left: 59%;
+bottom: 12%;
+}
+
+#MK{
+left: 49%;
+bottom: 6.5%;
+}
+
+#AL{
+left: 40%;
+bottom: 14%;
+}
+
+#ME{
+left: 37.5%;
+bottom: 25.5%;
+}
+
+#BiH{
+left: 36%;
+bottom: 42.5%;
+}
+
+#CR{
+left: 35.2%;
+bottom: 58%;
+}
+
+#HU{
+left: 37%;
+bottom: 71.8%;
+}
+
+/*** FOOTER ***/
+footer {
+  background-color: #487f2e;
+  color: #fefa99;
+  text-align: center;
+  position: absolute;
+  bottom: 0px;
+  padding: 10px;
+  width: 100%;
+}
+
+/*** POPUP ***/
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.popup.hidden {
+  display: none;
+}
+
+.popup-content {
+  background: #fefa99;
+  padding: 20px;
+  max-width: 400px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#popup-close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
