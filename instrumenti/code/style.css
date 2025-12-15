@@ -1,0 +1,168 @@
+/* color palette */
+/*
+    zuto: #fefa99
+    lime: #c4fea9
+    zeleno: #487f2e
+    text-zeleno: #52823b
+*/
+
+* {
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fefa99;
+}
+
+.top-bar {
+    margin-bottom: 1%;
+}
+
+.site-title {
+    font-size: 250%;
+    text-align: center;
+    margin-bottom: 1%;
+    margin-top: 1%;
+    color: #52823b;
+    text-shadow: #487f2e 2px 1px 2px;
+}
+
+.main-nav {
+width: 100%;
+background-color: #c4fea9;
+padding: 0%;
+}
+
+.main-nav ul {
+    align-items: center;
+    list-style-type: none;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+
+.main-nav li {
+    float: left;
+    width: 20%;
+    text-align: center;
+    height: 100%;
+    margin: 0%;
+    padding-bottom: 1%;
+    padding-top: 1%;
+}
+
+.main-nav a{
+    color: #52823b;
+    font-size: 150%;
+    transform: scale(1.0);
+    transition: all 1s ease-in-out;
+    display: inline-block;
+}
+
+.main-nav a:hover{
+    transform: scale(1.2);
+    transition: all 1s ease-in-out;
+    text-shadow: #487f2e 2px 1px 2px;
+}
+
+.main-nav li.active{
+    background-color: #487f2e;
+}
+
+.main-nav li.active a{
+    color: #fefa99;
+}
+
+.container {
+    width: 100%;
+}
+
+.container-title {
+    text-align: center;
+    width: 100%;
+    font-size: 175%;
+    color: #52823b;
+    text-shadow: #487f2e 2px 1px 2px;
+    margin-bottom: 1%;
+}
+
+.content {
+    align-items: center;
+    align-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.content-title {
+    display: flex;
+    writing-mode: vertical-lr;
+    text-orientation: upright;
+    font-size: 500%;
+    color: #52823b;
+    text-shadow: #487f2e 0px 0px 10px;
+    float: left;
+    position: fixed;
+    left: 10%;
+    vertical-align: middle;
+    align-items: center;
+    justify-content: center;
+    height: 69%;
+}
+
+.content-media {
+    width: 50%;
+    float: left;
+    position: fixed;
+    left: 25%;
+}
+
+.content-media table {
+    width: 100%;
+    align-items: center;
+    align-content: center;
+    table-layout: fixed;
+}
+
+.content-media td {
+    table-layout: fixed;
+    border: 2px black solid;
+    text-align: center;
+    width: 4%;
+    height: 10%;
+    padding-bottom: 2.5%;
+    padding-top: 2.5%;
+    overflow: hidden;
+}
+
+.slika {
+background-color: white;
+object-fit: scale-down;
+overflow: hidden;
+}
+
+.zvuk {
+    background-color: white;
+}
+
+.sound-btn {
+    width: 40px;
+    cursor: pointer;
+    transition: transform 0.5s ease;
+}
+
+.sound-btn:hover {
+    transform: scale(1.2);
+}
+
+footer {
+  background-color: #487f2e;
+  color: #fefa99;
+  text-align: center;
+  position: absolute;
+  bottom: 0%;
+  padding: 1%;
+  width: 100%;
+}
